@@ -157,7 +157,7 @@
 
 #  Requirements
 
-- ROS 2 (Humble)
+- ROS2 (Humble)
 - Python 3.8+
 - OpenCV
 - NumPy
